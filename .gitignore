@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_*
+known_hosts*
+
+# Large/runtime artifacts
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.dump
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# OS/editor/cache
+.DS_Store
+__pycache__/
+*.pyc
+.cache/
+.tmp/
+tmp/
+*.swp
+*.swo
+*~
+
