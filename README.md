@@ -1,4 +1,4 @@
-# Codex Actions
+# AI-agents
 
 Repository for Codex operational history that is not tied to one product repo.
 
@@ -32,4 +32,3 @@ Suggested commit messages:
 - `Log DataFlow MCP setup`
 - `Document Codex Git workflow`
 - `Record SSH access decision`
-
